@@ -1,0 +1,52 @@
+{
+  "name": "oopsec",
+  "version": "0.1.0",
+  "description": "😬 Your app got caught. Security auditor for React Native apps — finds secrets, leaks & vulnerabilities before hackers do.",
+  "main": "packages/core/index.js",
+  "bin": {
+    "oopsec": "./packages/cli/index.js"
+  },
+  "scripts": {
+    "start": "node packages/cli/index.js",
+    "test": "node --test tests/secret-patterns.test.js tests/rn-patterns.test.js tests/core.test.js",
+    "lint": "eslint packages/"
+  },
+  "keywords": [
+    "react-native",
+    "security",
+    "audit",
+    "apk",
+    "secrets",
+    "vulnerability",
+    "scanner",
+    "opsec",
+    "mobile-security",
+    "owasp"
+  ],
+  "author": "pythonsst",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pythonsst/oopsec.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pythonsst/oopsec/issues"
+  },
+  "homepage": "https://github.com/pythonsst/oopsec#readme",
+  "dependencies": {
+    "adm-zip": "^0.5.10",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "glob": "^10.3.10",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "packages/",
+    "README.md",
+    "LICENSE"
+  ]
+}
